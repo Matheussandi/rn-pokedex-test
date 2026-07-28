@@ -1,0 +1,6 @@
+query ListPokemonTypes {
+  type(order_by: { name: asc }) {
+    id
+    name
+  }
+}
